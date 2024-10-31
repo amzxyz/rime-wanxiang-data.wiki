@@ -72,7 +72,7 @@ git clone https://github.com/lotem/librime-octagram.git
 cd librime-octagram
 编译
 mkdir build && cd build
-
+```
 先编辑CMakeLists.txt文件，要把tools文件夹的build-grammar一起带上编译
 改成如下：------------------------
 ```
