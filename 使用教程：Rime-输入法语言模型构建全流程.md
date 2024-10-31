@@ -140,12 +140,13 @@ cmake ..
 make -j$(nproc)
 ```
 不出意外就可以编译出来，会生成一个可执行文件build_grammar
-6. 此时在终端给该文件添加执行权限
+此时在终端给该文件添加执行权限
 ```sudo chmod +x build_grammar```
 
-7. 模型构建
+6. 模型构建
 接下来到了python自动化环节，我写了全流程构建语言模型的脚本，必须在前面这些工作就绪，build_grammar成功生成，我没有测试这个跨设备跨环境是如何的表现，但是mac和linux不通用
 构建py运行环境
+
 ```sudo apt install python3 python3-setuptools python3-dev python3.12-venv pip python3-yaml```
 创建一个虚拟环境，cd你的工作目录中
 ```
