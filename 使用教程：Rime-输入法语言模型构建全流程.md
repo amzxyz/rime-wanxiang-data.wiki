@@ -154,9 +154,14 @@ pip install --upgrade pip
 python3 -m venv myenv
 ```
 Python 依赖：，未列出的如有报错未安装的安装上即可
+```
 pip install jieba lxml OpenCC pypinyin pypinyin-dict scikit-learn tqdm
+```
 运行脚本，可以在脚本中设定输入输出文件夹各种参数
 准备语料文件：将你的原始语料文件放入语料输入文件夹
+
 ```source myenv/bin/activate```进去虚拟环境
+
 运行下面命令
+
 ```python 语言模型构建.py```
