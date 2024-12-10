@@ -63,9 +63,11 @@
 小折扣因子设置（高频项更被压低）：
 
 ```lmplz -o 2 --discount_fallback 0.2 0.3 1.5 --text corpus.txt --arpa bigram_model.arpa```
+
 中等折扣因子设置（适中）：
 
 ```lmplz -o 2 --discount_fallback 0.5 0.5 1.5 --text corpus.txt --arpa bigram_model.arpa```
+
 高折扣因子设置（高频项较少被压低）：
 
 ```lmplz -o 2 --discount_fallback 0.7 0.8 1.5 --text corpus.txt --arpa bigram_model.arpa```
