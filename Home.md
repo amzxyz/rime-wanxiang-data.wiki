@@ -1,5 +1,6 @@
 ## 关于RIME‐LMDG的一切
 ### 目录
+[自述](https://github.com/amzxyz/RIME-LMDG/wiki/%E8%87%AA%E8%BF%B0)
 
 [项目简介](https://github.com/amzxyz/RIME-LMDG/blob/main/README.md)
 
